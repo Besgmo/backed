@@ -16,6 +16,15 @@ testnet (`onyx-1`).
 signed with the real Adena extension on Onyx ([record](docs/DEMO.md#record-of-the-public-run)). A flexible pledge and a charity
 gift have run there too. Sponsor matching and the members’ wall have run in local tests only.
 
+## Check it on chain (read only)
+
+- In GnoWeb: [campaigns](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed), [a funded campaign](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed:campaign/2), [a pass](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed:pass/1), [a reward drop](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed:drop/1)
+- Read functions that return JSON: `StatsJSON`, `ListJSON`, `CampaignJSON`, `RecentJSON`, `WalletJSON`, `DropJSON`
+
+```bash
+gnokey query vm/qeval -data "gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed.StatsJSON()" -remote https://rpc.onyx.testnets.gno.land:443
+```
+
 ## What it does
 
 - **Three campaign models,** each stated before anyone signs: *all or nothing* (held by the realm,
