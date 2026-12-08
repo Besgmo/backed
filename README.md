@@ -12,8 +12,9 @@ testnet (`onyx-1`).
 **Demo video:** <https://youtu.be/LiyVNgFgV3g> (recorded on a local test chain, before the Onyx deployment).
 **Hackathon entry:** <https://dorahacks.io/build/53730>.
 
-**Status:** published on 8 December 2026. Connecting Adena and creating a campaign have been done with the real
-extension; pledge, payout, drop, claim and refund are tested on the local chain only. See [docs/ONYX.md](docs/ONYX.md).
+**Status:** published on 8 December 2026. Create, pledge, close, payout, reward drop, claim and refund have been
+signed with the real Adena extension on Onyx ([record](docs/DEMO.md#record-of-the-public-run)). A flexible pledge and a charity
+gift have run there too. Sponsor matching and the members’ wall have run in local tests only.
 
 ## What it does
 

@@ -29,11 +29,22 @@ Fill this only with what really happened.
 | publish backed | `j+VKEkKhHryJuePwfCty9DdkdA+23G/ka0zKzEBBKOY=` | 1713509 |
 | publish tidetoken | `FCcuNrAqYZq5JkTJ/VTFsfoY67EnUu6QXlq88mA9UuM=` | 1713510 |
 | publish backstage | `oizSd0MAyiEejZNmWqka4V4q95UdxkI3hH+EFvZPkhM=` | 1713511 |
-| CreateCampaign | `9ZRVd6N7IPViXTcur3YZF8sJpWHwaJ0u/AFDZpF8imc=` | 1713907 |
-| Back (first) | | |
-| Back (second) | | |
-| Withdraw | | |
-| OpenDrop | | |
-| ClaimDrop | | |
-| Refund | | |
-| Donate | | |
+| CreateCampaign (Field Notes) | `9ZRVd6N7IPViXTcur3YZF8sJpWHwaJ0u/AFDZpF8imc=` | 1713907 |
+| CreateCampaign (goal 1 GNOT) | `tRSG0E8MEf9DQqJyh3YawsUQSIsFakfSe4V36hFrupo=` | 1714834 |
+| CreateCampaign (goal 5 GNOT) | `pg//MB209qvSSaK4Y1Pe81e4jdnmSF/ktcwKc37iELY=` | 1714848 |
+| Back (first) | `VyrX01QqZUEJlC1bO9wrTsk3BHMvNRfWB5MTk8r9MsE=` | 1714898 |
+| Back (second) | `lQscK22wI08SfifYyUw6hXWtsLFzxYA3TLfUcPJ6q9s=` | 1714912 |
+| Finalize (close the funded one) | `mUhR8i6IpmhTlolI3Qu9bzeaecgRsvnt6XSr8Kq6v+4=` | 1715028 |
+| Withdraw | `UZXCPQsF0ZYJYz2ngPswHe2kGfNIGzIgx49Q1hB2aog=` | 1715040 |
+| Faucet (test TIDE) | `GIt1D2yiRPEuoEJG8SiEh2Dljr3kDFw/Ono1dGm1UIU=` | 1715054 |
+| OpenDrop | `Qu1/gDdX9k+OHi/0MkuKPQ/rs3Bhx/1ZVaif9i/C1XI=` | 1715067 |
+| ClaimDrop | `899E0SeLK2WOhqstAjrs/QUZLy61BM4CGwcXJmPDMgc=` | 1715124 |
+| Refund | `AVXzX7QxDlc7Trmepxj8idvNELquD7dHqimCfrKHkN8=` | 1715141 |
+| Donate (demo charity) | `LrvKa2uyMF30NLvc78G8dhysDKYqnpxl2Jagn8gtkIM=` | 1715511 |
+| Back (demo, third tier) | `8cES+GePbHuf+fp2U1o4+uHP95no+5uLjoGf0tqImfU=` | 1715497 |
+| Back (demo, flexible) | `2PONOJpvX3W9v68UKO3UVBp0okMmG4xZzkZIpvsbZQY=` | 1715532 |
+
+The public run was shorter than the script above: two test accounts of the team, and one 1 GNOT tier with one
+backer in each of the two test campaigns. The calls in this table after publishing were signed in Adena on
+<https://backed.click>. The three campaigns marked "Demo" were created by the team with `gnokey` to show the other
+campaign models.

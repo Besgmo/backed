@@ -1,7 +1,7 @@
 # Publishing to the Onyx testnet
 
-**Published on 8 December 2026.** The three realms are on Onyx under a test account's address. One campaign has
-been created there through the app, signed in Adena; no pledge or claim has been made yet.
+**Published on 8 December 2026.** The three realms are on Onyx under a test account's address. Pledges, a payout,
+a reward drop, a claim and a refund have been signed in Adena through the app ([record](DEMO.md#record-of-the-public-run)).
 
 | Realm | Path | Block | Transaction |
 |---|---|---|---|
@@ -43,6 +43,6 @@ node scripts/onyx.mjs status g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx
 
 ## Not verified yet
 
-- The Adena path end to end. Connecting and creating a campaign work with the extension; pledge, payout, drop,
-  claim and refund have not been signed with it yet.
+- With Adena: sponsor matching, the members’ wall, sending a pass, campaign updates and taking back unclaimed drop
+  tokens.
 - Whether Adena shows the pass in its collection view. Do not claim it until it has been seen.
