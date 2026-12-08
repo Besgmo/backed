@@ -79,6 +79,11 @@ export function Foot() {
           An independent hackathon project. Passes are keepsakes and perks, not shares. Test GNOT has no value
           {CONFIG.devSigner ? ', and the campaigns on this local chain are invented' : ''}.
         </p>
+        <p>
+          <a href="https://dorahacks.io/build/53730" target="_blank" rel="noreferrer">Our entry on DoraHacks</a>
+          {' · '}
+          <a href="https://youtu.be/LiyVNgFgV3g" target="_blank" rel="noreferrer">Demo video</a>
+        </p>
         {CREDIT && <p>{CREDIT}</p>}
       </div>
     </footer>

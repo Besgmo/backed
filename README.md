@@ -9,6 +9,9 @@ claims reward drops, opens perks in other realms and, if a goal is missed, shows
 **Live:** <https://backed.click>, with the realm [`gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed`](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed) on the Onyx
 testnet (`onyx-1`).
 
+**Demo video:** <https://youtu.be/LiyVNgFgV3g> (recorded on a local test chain, before the Onyx deployment).
+**Hackathon entry:** <https://dorahacks.io/build/53730>.
+
 **Status:** published on 8 December 2026. Connecting Adena and creating a campaign have been done with the real
 extension; pledge, payout, drop, claim and refund are tested on the local chain only. See [docs/ONYX.md](docs/ONYX.md).
 
