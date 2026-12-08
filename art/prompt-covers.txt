@@ -1,0 +1,17 @@
+Generate six separate photographs with your image generation tool, one call per picture, each in landscape 3:2 (1536x1024). Save each into the current folder under the exact file name given, copying it from wherever the tool puts it. Do not edit, resize or composite anything, and write no code.
+
+Shared art direction for all six, so they read as one family: premium editorial photography, real materials, hard directional sunlight with crisp shadows, calm composition with generous negative space around one clear subject, a single vivid persimmon-orange element in every frame, soft sky blue and warm off-white as the supporting colours. Absolutely no text, no letters, no numbers, no logos, no watermarks, no user interface anywhere in the pictures.
+
+1. tidewatch.png — A compact persimmon-orange flood sensor with a small solar panel, bolted to a weathered wooden post standing in a wide calm river at early morning; an engineer's hands in a waxed jacket reach in to adjust it; mist and a small town far behind.
+
+2. lanternfall.png — Video game key art, painterly 3D: a tiny hooded traveller carrying a glowing persimmon lantern across a narrow rope bridge inside an enormous deep-blue canyon with floating rocks; strong sense of scale; no text.
+
+3. paper-orchestra.png — A young musician in a cream shirt playing a large cello made entirely of folded and layered cardboard and paper, in a bright studio against a sky-blue seamless backdrop, a persimmon paper horn on the floor.
+
+4. kiln.png — Close view of two pairs of hands shaping wet clay on a pottery wheel in a sunlit shared ceramic studio; shelves of unglazed pots behind, one finished persimmon-glazed bowl in focus beside the wheel.
+
+5. night-shelf.png — A cosy evening reading corner for children, no people: low wooden bookshelves full of picture books, a persimmon floor cushion, a warm lamp, a tall window with blue dusk outside.
+
+6. field-notes.png — A rugged pocket-sized solar field notebook device with a blank pale e-ink screen and one persimmon button, lying on a flat granite rock beside a pencil and a hiking glove, high mountain light, blue sky reflected.
+
+Reply with only the six file names you saved.

@@ -1,0 +1,57 @@
+# Backed
+
+**Back it early. Keep the pass.** Reward crowdfunding on Gno.land.
+
+A backer picks a tier and sends GNOT. In the same transaction the realm mints a numbered pass (GRC721)
+that records the campaign, the tier, the number, the amount and the block. The pass is what later
+claims reward drops, opens perks in other realms and, if a goal is missed, shows the refund.
+
+**Live:** <https://backed.click>, with the realm [`gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed`](https://onyx.testnets.gno.land/r/g1kkhdtmwq825czwwhw34f5ws3h69qhv42rfj2cx/backed) on the Onyx
+testnet (`onyx-1`).
+
+**Status:** published on 8 December 2026. Connecting Adena and creating a campaign have been done with the real
+extension; pledge, payout, drop, claim and refund are tested on the local chain only. See [docs/ONYX.md](docs/ONYX.md).
+
+## What it does
+
+- **Three campaign models,** each stated before anyone signs: *all or nothing* (held by the realm,
+  refunded if the goal is missed), *flexible* (forwarded at once, no refund) and *charity* (any
+  amount, thank-you passes, no token rewards).
+- **One to four fixed tiers** with optional limited supply; terms cannot be edited after publishing.
+- **Reward drops:** the creator funds a GRC20 pool in full; passes that exist at that moment are
+  eligible; whoever holds a pass claims once; unclaimed tokens return after the window.
+- **Sponsor matching:** one for one, up to a budget funded in advance.
+- **Composability:** `r/backstage` is a separate realm that opens a wall to holders of high tiers.
+- **Verifiable without the app:** pass pictures are drawn on chain, and `Render` gives every
+  campaign, pass, drop and wallet a page in GnoWeb.
+
+## Run it
+
+Needs Node 24 and `gno`, `gnoland`, `gnokey` v1.8.0 with a matching checkout.
+
+```bash
+node scripts/localnet.mjs
+node scripts/seed.mjs
+cd web && npm install && BACKED_DEV_SIGNER=1 npm run dev   # http://127.0.0.1:4750
+```
+
+All campaigns in the sample data are invented. Test GNOT has no value.
+
+## Tests
+
+```bash
+bash scripts/test.sh      # realm tests
+cd web && npm test        # web tests
+node scripts/e2e.mjs      # the money cycle and its refusals on a running local chain
+```
+
+## Read more
+
+- [Setup](docs/SETUP.md)
+- [Architecture](docs/ARCHITECTURE.md): realms, states, money
+- [Security notes and known limits](docs/SECURITY.md)
+- [Publishing to Onyx](docs/ONYX.md) and the [jury demo](docs/DEMO.md)
+- [Gno MCP record](docs/MCP.md)
+
+An independent hackathon project, not an official Gno.land product. Passes are keepsakes and perks,
+not shares or investments.

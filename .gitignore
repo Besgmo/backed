@@ -1,0 +1,14 @@
+node_modules/
+dist/
+dist-demo/
+art/gen/
+art/*.log
+art/*.run.log
+*.local
+.env
+.env.*
+
+# videos are published separately; the submission draft stays local
+media/
+docs/SUBMISSION.md
+.DS_Store

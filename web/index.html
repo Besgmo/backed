@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f4f1ea" />
+    <title>Backed — back it early, keep the pass</title>
+    <meta name="description" content="Reward crowdfunding on Gno.land. Every tier pledge mints a numbered pass; goals that miss are refunded." />
+    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <script>
+      // The theme is set before the first paint, so nothing flashes.
+      const saved = localStorage.getItem('backed.theme');
+      document.documentElement.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
+    <style>
+      #boot { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: #f4f1ea; transition: opacity .35s cubic-bezier(.23,1,.32,1), visibility .35s; }
+      html[data-theme='dark'] #boot { background: #12100e; }
+      #boot svg { width: 52px; height: 66px; animation: boot 1.3s cubic-bezier(.77,0,.175,1) infinite; }
+      #boot.gone { opacity: 0; visibility: hidden; }
+      @keyframes boot { 0% { transform: perspective(240px) rotateY(0) } 50%, 60% { transform: perspective(240px) rotateY(180deg) } 100% { transform: perspective(240px) rotateY(360deg) } }
+      @media (prefers-reduced-motion: reduce) { #boot svg { animation: none } }
+    </style>
+  </head>
+  <body>
+    <div id="boot" role="status" aria-label="Loading Backed">
+      <svg viewBox="0 0 44 56"><path fill="#ff4d1f" d="M8 0H36a8 8 0 0 1 8 8V19a9 9 0 0 0 0 18V48a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8Z" /></svg>
+    </div>
+    <div id="root"></div>
+    <noscript>Backed needs JavaScript to read the chain.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
